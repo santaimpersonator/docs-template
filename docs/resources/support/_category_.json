@@ -1,0 +1,12 @@
+{
+    "position": 2,
+    "label": "Support Resources",
+    "description": "Resources for technical support and customer service inquiries",
+    "customProps": {
+        "iconify": "mdi:support"
+    },
+    "link": {
+        "type": "generated-index"
+    },
+    "collapsed": true
+}

@@ -1,0 +1,12 @@
+{
+    "position": 5,
+    "label": "Technical Resources",
+    "description": "Resources for the product, including datasheets, application notes, and manuals",
+    "customProps": {
+        "iconify": "mdi:folder-file-outline"
+    },
+    "link": {
+        "type": "generated-index"
+    },
+    "collapsed": false
+}

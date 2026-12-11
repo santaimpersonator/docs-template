@@ -1,0 +1,12 @@
+{
+    "position": 3,
+    "label": "Hardware",
+    "description": "Guides covering hardware components and product integration",
+    "customProps": {
+        "iconify": "material-symbols:developer-board"
+    },
+    "link": {
+        "type": "generated-index"
+    },
+    "collapsed": false
+}
