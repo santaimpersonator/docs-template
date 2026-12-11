@@ -1,0 +1,12 @@
+{
+    "position": 4,
+    "label": "Software",
+    "description": "Guides covering software development and programming",
+    "customProps": {
+        "iconify": "fa7-solid:computer"
+    },
+    "link": {
+        "type": "generated-index"
+    },
+    "collapsed": false
+}
